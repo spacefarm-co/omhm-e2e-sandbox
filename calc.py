@@ -3,3 +3,7 @@
 
 def add(a: int, b: int) -> int:
     return a + b
+
+
+def neg(a: int) -> int:
+    return -a
